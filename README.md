@@ -1,9 +1,14 @@
 # SR Digital
 
-- Rebranding ID: 67c2c1ceaf5502f13f93f1b6
-- User ID: 678e01035b14fe0a7dc95ac9
-- App name: SR Digital
-- Product name: Button Sender
+SR Digital by SR Digital.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/8cb96f13-8a15-412d-ae2e-598d7739870a.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/8cb96f13-8a15-412d-ae2e-598d7739870a.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/67c2c1ceaf5502f13f93f1b6/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **SR Digital** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/67c2c1ceaf5502f13f93f1b6/releases/latest) and reinstall.
